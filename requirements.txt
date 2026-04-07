@@ -1,0 +1,22 @@
+# Core audio dependencies
+numpy
+scipy
+customtkinter
+pyaudio
+tqdm
+nltk
+Pillow
+
+# macOS scroll wheel support (Tk 9.x workaround)
+pyobjc-core; sys_platform == "darwin"
+pyobjc-framework-Cocoa; sys_platform == "darwin"
+
+# MLX TTS Models (Apple Silicon) - Python 3.13+
+# Provides: Qwen3-TTS, Chatterbox, Chatterbox Turbo, Kokoro, CSM, Dia, OuteTTS, Spark, Soprano
+mlx
+mlx-audio
+mlx-lm
+
+# For voice recording
+soundfile
+sounddevice

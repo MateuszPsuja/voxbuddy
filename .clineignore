@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# Audio assets (large binary files)
+asset/voices/
+asset/polish_voices/
+asset/custom_voices/
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Temporary generated audio
+temp_qwen*.wav
+temp_chatterbox*.wav
+
+# macOS
+.DS_Store
+
+# Git
+.git/

@@ -1,0 +1,10 @@
+mlx_bark/
+venv/
+__pycache__/
+*.pyc
+weights/
+generation.wav
+.DS_Store
+mlx_venv/
+temp/
+.cline
