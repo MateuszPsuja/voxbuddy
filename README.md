@@ -1,10 +1,12 @@
 # VoxBuddy
 
-![VoxBuddy logo](asset/png/voxbuddy_logo.png)
+<p align="center">
+  <img src="asset/png/voxbuddy_logo.png" alt="VoxBuddy logo" width="220">
+</p>
 
 ## Screenshots
 
-- ![VoxBuddy UI screenshot](screenshots/voxBuddy_screenshot.jpg)
+![VoxBuddy UI screenshot](screenshots/voxBuddy_screenshot.jpg)
 
 VoxBuddy is a local desktop text-to-speech app for macOS on Apple Silicon. It provides a simple GUI for generating speech with MLX-accelerated models, switching between multiple TTS engines, cloning voices from reference audio, recording new voice samples, and exporting finished audio as WAV.
 
