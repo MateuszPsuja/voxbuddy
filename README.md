@@ -126,6 +126,10 @@ This keeps long passages more manageable and reduces the likelihood of unstable 
 - If you run into Hugging Face rate limits, setting `HF_TOKEN` in your shell may help.
 - `run_ui.sh` activates the local virtual environment and starts the desktop UI with Python 3.13.
 
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
 ### Troubleshooting
 
 - If you see audio device or permission errors on macOS, ensure Terminal (or the app you use to run Python) has Microphone and Input/Output permissions in System Settings → Privacy & Security.
